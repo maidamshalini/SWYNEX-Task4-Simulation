@@ -1,0 +1,21 @@
+SWYNEX TASK 4 - SIMULATION RESULTS
+
+Project: Digital Controller Verification
+
+Design File: Controller.v
+Testbench File: Controller-tb.v
+
+Simulation Tool: Icarus Verilog
+Simulator: EDA Playground
+
+Simulation Status: Completed
+
+Test Cases:
+1. Normal Input - Checked
+2. Missing Input - Checked
+3. Constraint Violation - Checked
+
+Simulation Output: Recorded
+
+Conclusion:
+The controller design was simulated using the Verilog testbench.
