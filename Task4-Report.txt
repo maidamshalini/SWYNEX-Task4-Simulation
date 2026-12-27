@@ -1,0 +1,38 @@
+SWYNEX VLSI DESIGN INTERNSHIP
+
+Task 4 – Digital Controller Verification Report
+
+Student Name: Maidam Shalini
+
+Project Title: Digital Controller Verification
+
+1. Objective
+
+To verify the digital controller functionality using Verilog simulation and test cases.
+
+2. Design Details
+
+- Design File: Controller.v
+- Testbench File: Controller-tb.v
+- Simulation Tool: EDA Playground
+- Simulator: Icarus Verilog
+
+3. Verification Test Cases
+
+1. Normal Input – Checked
+2. Missing or Empty Input – Checked
+3. Constraint Violation – Checked
+
+4. Simulation Results
+
+The controller design was simulated using the Verilog testbench. Simulation outputs were recorded in the simulation results file.
+
+5. Validation
+
+Three test cases were documented in validation-results.csv.
+
+6. Conclusion
+
+The digital controller verification task was documented using Verilog simulation and validation test cases.
+
+Internship: SWYNEX VLSI Design Internship
